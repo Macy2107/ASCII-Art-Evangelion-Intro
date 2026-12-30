@@ -1,0 +1,79 @@
+# 🎨 ASCII Art Evangelion
+ 
+A self-customized ASCII project using Java
+
+![image alt](https://github.com/Macy2107/COMP1589_Portfolio_Website/blob/main/Screenshot%202026-08-08%20at%2014.56.02.png?raw=true)
+ 
+## ⬇️ Downloading This Project
+ 
+1. Download or clone this repository to your computer.
+2. Make sure the video file used on the Music Video page is named exactly `CatVideo.mp4` and placed in the same folder as `video.html` — if it downloaded as `CatVideo.zip`, extract it first, then locate and rename the actual video file inside.
+3. Open `home.html` directly in a browser, or serve the folder with a local development server (e.g. `python3 -m http.server` or VS Code's Live Server extension) for the best experience.
+## 🌐 Live Pages
+
+ 
+## 🛠️ Built With
+ 
+- **Java Swing** — JFrame, JPanel
+- **Java File IO** - Buffered Input Stream
+- **ASCII pixel symbols** - Attached from an open-source GitHub page
+
+## 📁 Project Structure
+ 
+```
+.
+├── music
+│   └── Neon Genesis Evangelion - I CAN'T STOP THE LONELINESS edit.weba
+├── pom.xml
+├── src
+│   ├── main
+│   │   ├── java
+│   │   │   └── com
+│   │   │       └── example
+│   │   │           ├── Art.java
+│   │   │           ├── Frame.java
+│   │   │           └── Youtube.java
+│   │   └── resources
+│   └── test
+│       └── java
+├── target
+│   ├── classes
+│   │   └── com
+│   │       └── example
+│   │           ├── Art.class
+│   │           ├── Frame.class
+│   │           └── Youtube.class
+│   └── generated-sources
+│       └── annotations
+├── video
+│   └── video.mp4
+└── yt-dlp
+
+17 directories, 10 files
+```
+ 
+## ✨ Key Features
+ 
+- **Render Youtube Video** — Any Youtube Video link can be processed via Bash command lines into .mp3 and .mp4
+- **2D Anime Intro only** - Works well in 2D as Anime, 3D or realistic can't save memory and lower in quality
+
+## 🎨 Design System
+ 
+ 
+## 🚀 Getting Started
+ 
+1. Clone or download this repository
+
+## 📋 To-Do / Future Improvements
+ 
+- [ ] Connect the Q&A feedback form to a real backend (Formspree, EmailJS, or custom server)
+- [ ] Add more music video entries
+- [ ] Improve mobile navigation menu
+## 📬 Contact
+ 
+Find me via the links on the [Contact page](./contact.html) — LinkedIn, GitHub, or email.
+ 
+## 📄 License
+ 
+Personal project — created as part of university of Greenwich coursework (COMP1752) and for personal portfolio use.
+ 
