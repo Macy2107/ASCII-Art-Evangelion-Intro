@@ -9,8 +9,9 @@ A self-customized ASCII project using Java
 1. Download or clone this repository to your computer.
 2. Make sure the video file used on the Music Video page is named exactly `CatVideo.mp4` and placed in the same folder as `video.html` — if it downloaded as `CatVideo.zip`, extract it first, then locate and rename the actual video file inside.
 3. Open `home.html` directly in a browser, or serve the folder with a local development server (e.g. `python3 -m http.server` or VS Code's Live Server extension) for the best experience.
+   
 ## 🌐 Live Pages
-
+![Shinji](https://github.com/Macy2107/ASCII-Art-Evangelion-Intro/blob/4e060bf6d613ba2bfe1f29b11c13bf47b24eb9df/Screenshot%202026-12-30%20at%2013.33.55.png)
  
 ## 🛠️ Built With
  
