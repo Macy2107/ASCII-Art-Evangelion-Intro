@@ -17,6 +17,7 @@ A self-customized ASCII project using Java
 - **Java Swing** — JFrame, JPanel
 - **Java File IO** - Buffered Input Stream
 - **ASCII pixel symbols** - Attached from an open-source GitHub page
+- **Youtube Video link** - https://www.youtube.com/watch?v=FB-fBFpoURg
 
 ## 📁 Project Structure
  
@@ -69,11 +70,16 @@ A self-customized ASCII project using Java
 - [ ] Connect the Q&A feedback form to a real backend (Formspree, EmailJS, or custom server)
 - [ ] Add more music video entries
 - [ ] Improve mobile navigation menu
+      
 ## 📬 Contact
  
 Find me via the links on the [Contact page](./contact.html) — LinkedIn, GitHub, or email.
  
 ## 📄 License
  
-Personal project — created as part of university of Greenwich coursework (COMP1752) and for personal portfolio use.
+Personal side project
+Dependency use (Adapted from):
+- 
+Code Hints (Adapted from):
+
  
