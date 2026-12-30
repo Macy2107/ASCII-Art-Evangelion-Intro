@@ -2,7 +2,7 @@
  
 A self-customized ASCII project using Java
 
-![image alt](https://github.com/Macy2107/COMP1589_Portfolio_Website/blob/main/Screenshot%202026-08-08%20at%2014.56.02.png?raw=true)
+![Evangelion Intro](https://github.com/Macy2107/ASCII-Art-Evangelion-Intro/blob/4e060bf6d613ba2bfe1f29b11c13bf47b24eb9df/Screenshot%202026-12-30%20at%2013.33.55.png)
  
 ## ⬇️ Downloading This Project
  
