@@ -4,11 +4,12 @@ A self-customized ASCII project using Java
 
 ![Evangelion Intro](https://github.com/Macy2107/ASCII-Art-Evangelion-Intro/blob/4e060bf6d613ba2bfe1f29b11c13bf47b24eb9df/Screenshot%202026-12-30%20at%2013.33.55.png)
  
-## ⬇️ Downloading This Project
+## 🚀 Getting Started
  
-1. Download or clone this repository to your computer.
-2. Make sure the video file used on the Music Video page is named exactly `CatVideo.mp4` and placed in the same folder as `video.html` — if it downloaded as `CatVideo.zip`, extract it first, then locate and rename the actual video file inside.
-3. Open `home.html` directly in a browser, or serve the folder with a local development server (e.g. `python3 -m http.server` or VS Code's Live Server extension) for the best experience.
+1. Clone or download this repository
+2. Open an existing IDE (IntelliJ), VSCode, Eclipse etc. Make sure you've already configured JDK and Java version 11 is the best
+3. Reload all Maven dependencies
+4. Click play button and enjoy 😊
    
 ## 🌐 Live Pages
 ![Eva](https://github.com/Macy2107/ASCII-Art-Evangelion-Intro/blob/2990f2821395e7ad06fd47c55d6e99a420911ba1/Screenshot%202026-12-30%20at%2013.35.35.png)
@@ -61,10 +62,7 @@ A self-customized ASCII project using Java
 
 ## 🎨 Design System
  
- 
-## 🚀 Getting Started
- 
-1. Clone or download this repository
+I used a line of pixel code with `^",:;Il!i~+_-?][}{1)(|/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$, the original source I adapted were fully mentioned inside my code
 
 ## 📋 To-Do / Future Improvements
  
@@ -78,9 +76,12 @@ Find me via the links on the [Contact page](./contact.html) — LinkedIn, GitHub
  
 ## 📄 License
  
-Personal side project
-Dependency use (Adapted from):
-- 
-Code Hints (Adapted from):
+Personal side project (Just do for fun 😆🥹)
+
+- Dependency use (Adapted from):
+  
+- Code Hints (Adapted from):
+[1]https://github.com/thluiz/scholion/blob/main/clippings/2022-08/levelup-gitconnected-com--how-to-convert-an-image-to-ascii-art-with-python.md
+[2]https://github.com/prabhatsingh1iitd-cell/ASCII-Art-Generator/blob/main/ASCIIArt.java#L20
 
  
