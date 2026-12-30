@@ -12,6 +12,7 @@ A self-customized ASCII project using Java
    
 ## 🌐 Live Pages
 ![Shinji](https://github.com/Macy2107/ASCII-Art-Evangelion-Intro/blob/5628b97cd5e44bfb71658cb26f4dc166be0cdbf7/Screenshot%202026-12-30%20at%2013.35.00.png)
+![Eva](https://github.com/Macy2107/ASCII-Art-Evangelion-Intro/blob/2990f2821395e7ad06fd47c55d6e99a420911ba1/Screenshot%202026-12-30%20at%2013.35.35.png)
  
 ## 🛠️ Built With
  
