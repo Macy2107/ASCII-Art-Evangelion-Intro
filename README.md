@@ -11,7 +11,7 @@ A self-customized ASCII project using Java
 3. Open `home.html` directly in a browser, or serve the folder with a local development server (e.g. `python3 -m http.server` or VS Code's Live Server extension) for the best experience.
    
 ## 🌐 Live Pages
-![Shinji](https://github.com/Macy2107/ASCII-Art-Evangelion-Intro/blob/4e060bf6d613ba2bfe1f29b11c13bf47b24eb9df/Screenshot%202026-12-30%20at%2013.33.55.png)
+![Shinji](https://github.com/Macy2107/ASCII-Art-Evangelion-Intro/blob/5628b97cd5e44bfb71658cb26f4dc166be0cdbf7/Screenshot%202026-12-30%20at%2013.35.00.png)
  
 ## 🛠️ Built With
  
