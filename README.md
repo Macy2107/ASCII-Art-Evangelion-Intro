@@ -17,7 +17,7 @@ A self-customized ASCII project using Java
 ## 🛠️ Built With
  
 - **Java Swing** — JFrame, JPanel
-- **Java File IO** - Buffered Input Stream
+- **Java File IO** - Buffered Image
 - **ASCII pixel symbols** - Attached from an open-source GitHub page
 - **Youtube Video link** - https://www.youtube.com/watch?v=FB-fBFpoURg
 
@@ -66,9 +66,8 @@ I used a line of pixel code with `^",:;Il!i~+_-?][}{1)(|/tfjrxnuvczXYUJCLQ0OZmwq
 
 ## 📋 To-Do / Future Improvements
  
-- [ ] Connect the Q&A feedback form to a real backend (Formspree, EmailJS, or custom server)
-- [ ] Add more music video entries
-- [ ] Improve mobile navigation menu
+- [ ] FPS configure for 3D graphic videos (faster movements)
+- [ ] Enhance brightness
       
 ## 📬 Contact
  
